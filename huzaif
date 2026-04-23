@@ -1,0 +1,8 @@
+import numpy as np 
+import pandas as pd
+from sklearn.learn_model import LinearRegression
+from sklearn.metrics import mean_squerd_arror,r2_store
+from sklearn.model_selection import train_test_split
+df=pd.read_csv('auto-mpg.csv',na_value=['2','-','na','n/a'])
+print(df)
+print('checking for missing value',df)
